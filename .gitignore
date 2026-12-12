@@ -1,0 +1,23 @@
+# Unreal Engine generated files
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+
+# IDE and local user settings
+/.idea/
+/.vs/
+*.DotSettings.user
+*.VC.db
+*.VC.opendb
+*.sln
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
